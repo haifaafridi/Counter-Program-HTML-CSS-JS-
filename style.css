@@ -1,0 +1,23 @@
+#heading {
+    justify-content: center;
+    display: flex;
+    margin-top: 3em;
+    font-size: xx-large;
+    height: 90px;
+
+    font-family: monospace;
+}
+
+.screen {
+    font-weight: bolder;
+    font-size: 5em;
+    border-style: solid;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 270px;
+    height: 100px;
+    margin: 20px auto;
+
+}
